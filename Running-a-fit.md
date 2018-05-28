@@ -30,4 +30,4 @@ fit(p, pars = c(invls = 6.774452, a = -4.924121, b = 1.694529, c = 0.678906, d =
 warnings()
 ```
 
-Notice how `H2` function is passed as definition of `H` and how the numbers of `hpars` matches the arity of the `H2` function.
+Notice how `H2` function is passed as definition of `H` and how the `hpars` are used in the `H2` function.
